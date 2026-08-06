@@ -1,4 +1,4 @@
 AWS commands
 branch testinggit
 custom branching
-pulling from local
+pulling from local, repo
